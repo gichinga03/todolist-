@@ -1,4 +1,4 @@
-package com.example.todolist.model;
+package com.example.todolist.tdlst.model;
 //
 import jakarta.persistence.*;
 //this tells the jpa that this clsss should become a database table

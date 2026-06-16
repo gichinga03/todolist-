@@ -1,7 +1,7 @@
-package com.example.todolist.service;
+package com.example.todolist.tdlst.service;
 
-import com.example.todolist.model.User;
-import com.example.todolist.repository.UserRepository;
+import com.example.todolist.tdlst.model.User;
+import com.example.todolist.tdlst.repository.UserRepository;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.stereotype.Service;
 

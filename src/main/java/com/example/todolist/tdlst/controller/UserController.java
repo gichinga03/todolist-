@@ -1,8 +1,8 @@
-package com.example.todolist.controller;
+package com.example.todolist.tdlst.controller;
 
-import com.example.todolist.model.LoginRequest;
-import com.example.todolist.model.User;
-import com.example.todolist.service.UserService;
+import com.example.todolist.tdlst.model.LoginRequest;
+import com.example.todolist.tdlst.model.User;
+import com.example.todolist.tdlst.service.UserService;
 import org.springframework.web.bind.annotation.*;
 
 @RestController

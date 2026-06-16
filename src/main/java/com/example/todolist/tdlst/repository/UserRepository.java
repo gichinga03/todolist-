@@ -1,6 +1,6 @@
-package com.example.todolist.repository;
+package com.example.todolist.tdlst.repository;
 
-import com.example.todolist.model.User;
+import com.example.todolist.tdlst.model.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 public interface UserRepository
